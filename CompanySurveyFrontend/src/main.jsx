@@ -19,6 +19,7 @@ import "./index.css";
 // ===========================================
 import App from "./App";
 import { AuthProvider } from "./context/AuthProvider";
+import DocumentAssistantWidget from "./components/DocumentAssistantWidget";
 import { SurveyProvider } from "./context/SurveyContext";
 import { ThemeProvider } from "./context/ThemeContext";
 import "./styles/LightTheme.css";
@@ -36,7 +37,10 @@ createRoot(document.getElementById("root")).render(
             <ThemeProvider>
 
                 <SurveyProvider>
-                     <AuthProvider><App /></AuthProvider>
+                    <AuthProvider>
+                        <DocumentAssistantWidget />
+                        <App />
+                    </AuthProvider>
                 </SurveyProvider>
 
             </ThemeProvider>
